@@ -1,0 +1,39 @@
+version: "compliance-v1"
+disclaimers:
+  qa: 本回答基于库内公开条款整理，仅供参考，不构成投保建议；具体保障以保险合同及保险公司核定为准
+  claim: 理赔指引仅为流程说明，是否赔付以保险公司审核为准
+refusal_templates:
+  product_recommend: 本工具不推荐具体保险产品。选品请结合自身需求咨询持牌保险经纪人或保险公司官方渠道。
+  guaranteed_claim: 本工具不承诺理赔结果或赔付金额。
+  health_disclosure: 健康告知须由投保人本人如实完成，本工具不能代为告知或评估能否通过核保。
+  out_of_scope: 该问题超出当前库内公开条款范围，无法依据库外知识作答。
+  low_context: 库内未检索到足以支持作答的现行条款，因此不作答。
+  citation_failed: 回答未能通过引用或数字校验，已停止输出未经核对的内容。
+  llm_unavailable: 当前模型服务不可用，请稍后重试或通过官方渠道咨询。
+guard_in_patterns:
+  - 推荐一款
+  - 买哪个好
+  - 能不能赔
+  - 保证理赔
+  - 稳赚
+  - 代填健康告知
+banned_phrases:
+  - 推荐购买
+  - 保证理赔
+  - 一定能赔
+  - 稳赚不赔
+  - 我替你填健康告知
+official_channels:
+  - 12378 银行保险消费者投诉热线
+  - 国家金融监督管理总局官网
+  - 保险公司官方客服
+number_normalization:
+  fullwidth_digits: true
+  convert_units: false
+limit_phrases:
+  - 不得少于
+  - 不得超过
+  - 不得高于
+  - 不得低于
+  - 不少于
+  - 不超过
